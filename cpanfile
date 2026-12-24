@@ -1,7 +1,7 @@
 requires 'perl', '5.020';
 requires 'Crypt::JWT', '0.030';   # string verify_iss/verify_aud (0.029), PS* with a JWKS key
 requires 'HTTP::Message';
-requires 'JSON::MaybeXS';
+requires 'JSON::MaybeXS', '1.004000';
 requires 'LWP::Protocol::https';
 requires 'LWP::UserAgent';
 requires 'Moo';

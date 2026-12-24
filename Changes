@@ -1,6 +1,9 @@
 Revision history for WWW-Keycloak
 
 {{$NEXT}}
+    - Requires Crypt::JWT 0.030: releases before 0.029 reject every token,
+      because they take no string for the iss check, and 0.029 rejects every
+      PS256, PS384 and PS512 token
     - The API error carries the body of the answer, cut at 500 characters
     - An answer that is not JSON is an error that names the status, the
       method and the path
